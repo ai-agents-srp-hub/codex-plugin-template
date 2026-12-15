@@ -1,0 +1,16 @@
+{
+  "name": "codex-plugin-template",
+  "version": "1.0.0",
+  "description": "OpenAI Codex 신규 Skill/Plugin 저장소 생성용 표준 템플릿",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/codex-plugin-template",
+  "license": "Apache-2.0",
+  "skills": "./.agents/skills/",
+  "interface": {
+    "displayName": "Codex Plugin Template",
+    "category": "Development",
+    "logo": "./assets/logo.svg"
+  }
+}
